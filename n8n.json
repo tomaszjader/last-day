@@ -221,7 +221,7 @@
     },
     {
       "parameters": {
-        "jsCode": "// result = cały wynik z Google Sheets w jednej zmiennej\nconst result = items.map(item => item.json);\n\n// zwracamy to jako jedno pole\nreturn [{\n  json: {\n    result\n  }\n}];\n"
+        "jsCode": "const result = items.map(item => item.json);\nreturn [{\n  json: {\n    result\n  }\n}];"
       },
       "type": "n8n-nodes-base.code",
       "typeVersion": 2,
